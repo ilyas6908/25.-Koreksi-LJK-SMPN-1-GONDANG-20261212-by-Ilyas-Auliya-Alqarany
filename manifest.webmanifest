@@ -1,0 +1,64 @@
+{
+  "name": "25. Koreksi LJK by Ilyas",
+  "short_name": "25. Koreksi LJK",
+  "description": "Koreksi lembar jawaban komputer (LJK) lewat foto atau entri manual, lengkap dengan analisis hasil belajar dan butir soal.",
+  "lang": "id",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f2f8fc",
+  "theme_color": "#0b7fd0",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "id": "./index.html",
+  "categories": [
+    "education",
+    "productivity"
+  ],
+  "prefer_related_applications": false,
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "shortcuts": [
+    {
+      "name": "Entri manual",
+      "short_name": "Entri",
+      "url": "./index.html#manual",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Hasil dan rekap",
+      "short_name": "Hasil",
+      "url": "./index.html#hasil",
+      "icons": [
+        {
+          "src": "icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
